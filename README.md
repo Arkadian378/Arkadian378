@@ -17,7 +17,7 @@
 
 - 🔬 I study **reinforcement learning and multi-agent systems**, especially how agents plan and coordinate when they only see part of the world.
 - 🧭 In **Daedalus**, the maze changes every turn and each player has a hidden objective. **RAVEN** is the self-play agent I built to explore how to plan in that setting.
-- 🧰 I build environments, baselines, and interactive demos so you can inspect what an agent does, not just read its final score.
+- 🧰 I build environments, baselines, and interactive demos so you can inspect what an agent does, not just read its final score, my goal is to spread my knowledge of RL to new people.
 
 ### 🧪 Research & benchmarks
 
