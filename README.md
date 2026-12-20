@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arkadian378"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=15&amp;duration=3200&amp;pause=1200&amp;color=DC143C&amp;center=true&amp;vCenter=true&amp;width=660&amp;height=32&amp;lines=Multi-agent+reinforcement+learning;Planning+under+partial+observability;Interactive+experiments+and+reproducible+baselines;Robots+communication+and+coordination;Sim2Real+and+hardware+setups" alt="Multi-agent reinforcement learning, planning under partial observability, and robotics communication"></a>
+  <a href="https://github.com/Arkadian378"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=15&amp;duration=3200&amp;pause=1200&amp;color=DC143C&amp;center=true&amp;vCenter=true&amp;width=660&amp;height=32&amp;lines=Multi-agent+reinforcement+learning;Planning+under+partial+observability;Interactive+experiments+and+reproducible+baselines;Robots+communication+and+coordination;Sim2Real+and+hardware's+builds" alt="Multi-agent reinforcement learning, planning under partial observability, and robotics communication"></a>
 </p>
 
 <p align="center">
