@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Gabriele Ottiglio — Reinforcement learning and multi-agent systems">
+  <img src="assets/banner.png" width="100%" alt="Gabriele Ottiglio — Reinforcement learning and Multi-agent Communication">
 </p>
 
 <p align="center">
