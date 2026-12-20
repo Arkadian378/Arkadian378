@@ -13,13 +13,13 @@
   <a href="https://zenodo.org/records/15492715"><img alt="Zenodo preprint" src="https://img.shields.io/badge/Zenodo%20preprint-285C82?style=flat-square&amp;logo=zenodo&amp;logoColor=white"></a>
 </p>
 
-### 👋 About me
+### About me
 
-- 🔬 I study **reinforcement learning and multi-agent systems**, especially how agents plan and coordinate when they only see part of the world.
-- 🧭 In **Daedalus**, the maze changes every turn and each player has a hidden objective. **RAVEN** is the self-play agent I built to explore how to plan in that setting.
-- 🧰 I build environments, baselines, and interactive demos so you can inspect what an agent does, not just read its final score, my goal is to spread my knowledge of RL to new people.
+-  I study **reinforcement learning and multi-agent systems**, especially how agents plan and coordinate when they only see part of the world.
+-  In **Daedalus**, the maze changes every turn and each player has a hidden objective. **RAVEN** is the self-play agent I built to explore how to plan in that setting.
+-  I build environments, baselines, and interactive demos so you can inspect what an agent does, not just read its final score, my goal is to spread my knowledge of RL to new people.
 
-### 🧪 Research & benchmarks
+### Research & benchmarks
 
 | Project | What it does | Stack / links | Stars |
 | :-- | :-- | :-- | :--: |
@@ -27,7 +27,7 @@
 | [**NEAX**](https://github.com/Arkadian378/NEAX) | Continual learning with a counterfactual test for adding capacity, that helps in low capacity regimes. Research with Simone Scardapane. | <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-26364E?style=flat-square&amp;logo=pytorch&amp;logoColor=white"> | <img alt="NEAX stars" src="https://img.shields.io/github/stars/Arkadian378/NEAX?style=flat-square&amp;label=%E2%98%85&amp;color=9E1B32"> |
 | [**IG-ISVM**](https://github.com/Arkadian378/IG-ISVM) | Mutual-information filtering for incremental SVMs on streaming data, based on Incremental SVM by Poggio & Cauwenberghs. | <a href="https://zenodo.org/records/15492715"><img alt="Preprint" src="https://img.shields.io/badge/Preprint-9E1B32?style=flat-square&amp;logo=zenodo&amp;logoColor=white"></a> | <img alt="IG-ISVM stars" src="https://img.shields.io/github/stars/Arkadian378/IG-ISVM?style=flat-square&amp;label=%E2%98%85&amp;color=9E1B32"> |
 
-### 🛠️ Interactive tools & experiments
+### Interactive tools & experiments
 
 | Project | What it does | Stack / links | Stars |
 | :-- | :-- | :-- | :--: |
@@ -36,7 +36,7 @@
 | [**DiffX**](https://github.com/Arkadian378/Diffx) | A tiny automatic differentiation engine and MLP framework in pure Python in the style of minigrad by Karpathy. | <img alt="Python" src="https://img.shields.io/badge/Python-26364E?style=flat-square&amp;logo=python&amp;logoColor=white"> | <img alt="DiffX stars" src="https://img.shields.io/github/stars/Arkadian378/Diffx?style=flat-square&amp;label=%E2%98%85&amp;color=9E1B32"> |
 
 <details>
-<summary><strong>🎮 A look inside Daedalus</strong></summary>
+<summary><strong> A look inside Daedalus</strong></summary>
 <br>
 <p align="center">
   <a href="https://github.com/Arkadian378/Daedalus"><img width="640" src="https://raw.githubusercontent.com/Arkadian378/Daedalus/main/docs/menu.jpg" alt="Daedalus web app menu: play, replays, and training"></a>
