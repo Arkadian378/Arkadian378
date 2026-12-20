@@ -27,7 +27,7 @@
 | [**NEAX**](https://github.com/Arkadian378/NEAX) | Continual learning with a counterfactual test for adding capacity, that helps in low capacity regimes. Research with Simone Scardapane. | <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-26364E?style=flat-square&amp;logo=pytorch&amp;logoColor=white"> | <img alt="NEAX stars" src="https://img.shields.io/github/stars/Arkadian378/NEAX?style=flat-square&amp;label=%E2%98%85&amp;color=9E1B32"> |
 | [**IG-ISVM**](https://github.com/Arkadian378/IG-ISVM) | Mutual-information filtering for incremental SVMs on streaming data, based on Incremental SVM by Poggio & Cauwenberghs. | <a href="https://zenodo.org/records/15492715"><img alt="Preprint" src="https://img.shields.io/badge/Preprint-9E1B32?style=flat-square&amp;logo=zenodo&amp;logoColor=white"></a> | <img alt="IG-ISVM stars" src="https://img.shields.io/github/stars/Arkadian378/IG-ISVM?style=flat-square&amp;label=%E2%98%85&amp;color=9E1B32"> |
 
-### Interactive tools & experiments
+### Projects
 
 | Project | What it does | Stack / links | Stars |
 | :-- | :-- | :-- | :--: |
