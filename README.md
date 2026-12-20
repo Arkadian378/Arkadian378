@@ -13,7 +13,7 @@
   <a href="https://zenodo.org/records/15492715"><img alt="Zenodo preprint" src="https://img.shields.io/badge/Zenodo%20preprint-285C82?style=flat-square&amp;logo=zenodo&amp;logoColor=white"></a>
 </p>
 
-### About me
+### Who I am
 
 -  I study **reinforcement learning and multi-agent systems**, especially how agents plan and coordinate when they only see part of the world.
 -  In **Daedalus**, the maze changes every turn and each player has a hidden objective. **RAVEN** is the self-play agent I built to explore how to plan in that setting.
