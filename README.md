@@ -19,11 +19,11 @@
 -  In **Daedalus**, the maze changes every turn and each player has a hidden objective. **RAVEN** is the self-play agent I built to explore how to plan in that setting.
 -  I build environments, baselines, and interactive demos so you can inspect what an agent does, not just read its final score, my goal is to spread my knowledge of RL to new people, and make them passionate about this as I am.
 
-### Research & benchmarks
+### Research
 
 | Project | What it does | Stack / links | Stars |
 | :-- | :-- | :-- | :--: |
-| [**Daedalus / RAVEN**](https://github.com/Arkadian378/Daedalus) | A shifting-maze benchmark with hidden objectives, self-play, and information-set MCTS. | <img alt="Python" src="https://img.shields.io/badge/Python-26364E?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-26364E?style=flat-square&amp;logo=pytorch&amp;logoColor=white"> | <img alt="Daedalus / RAVEN stars" src="https://img.shields.io/github/stars/Arkadian378/Daedalus?style=flat-square&amp;label=%E2%98%85&amp;color=9E1B32"> |
+| [**Daedalus**](https://github.com/Arkadian378/Daedalus) | A shifting-maze benchmark with hidden objectives, self-play, and information-set MCTS. | <img alt="Python" src="https://img.shields.io/badge/Python-26364E?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-26364E?style=flat-square&amp;logo=pytorch&amp;logoColor=white"> | <img alt="Daedalus / RAVEN stars" src="https://img.shields.io/github/stars/Arkadian378/Daedalus?style=flat-square&amp;label=%E2%98%85&amp;color=9E1B32"> |
 | [**NEAX**](https://github.com/Arkadian378/NEAX) | Continual learning with a counterfactual test for adding capacity, that helps in low capacity regimes. Research with Simone Scardapane. | <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-26364E?style=flat-square&amp;logo=pytorch&amp;logoColor=white"> | <img alt="NEAX stars" src="https://img.shields.io/github/stars/Arkadian378/NEAX?style=flat-square&amp;label=%E2%98%85&amp;color=9E1B32"> |
 | [**IG-ISVM**](https://github.com/Arkadian378/IG-ISVM) | Mutual-information filtering for incremental SVMs on streaming data, based on Incremental SVM by Poggio & Cauwenberghs. | <a href="https://zenodo.org/records/15492715"><img alt="Preprint" src="https://img.shields.io/badge/Preprint-9E1B32?style=flat-square&amp;logo=zenodo&amp;logoColor=white"></a> | <img alt="IG-ISVM stars" src="https://img.shields.io/github/stars/Arkadian378/IG-ISVM?style=flat-square&amp;label=%E2%98%85&amp;color=9E1B32"> |
 
